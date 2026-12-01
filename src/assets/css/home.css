@@ -1,0 +1,106 @@
+.fondo {
+    background-color: #0b0d17;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ventana {
+    background: radial-gradient(circle at top center, #252849 0%, #151828 45%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+}
+
+.punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.rojo { background-color: #ff5f56; }
+.amarillo { background-color: #ffbd2e; }
+.verde { background-color: #27c93f; }
+
+.titulo {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.subtitulo {
+    color: #fefeff;
+}
+
+.Terminal {
+    background-color: #121521;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.T-HEAD {
+    background-color: #1a1e32;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 10px 16px;
+}
+
+.T-Titulo {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.T-BODY {
+    display: flex;
+    height: 280px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+#terminalPHP,
+#terminalPYTHON {
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    margin: 0;
+    background-color: transparent;
+    color: #7dd3fc;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    outline: none;
+    overflow: auto;
+    white-space: pre;
+    text-align: left;
+    resize: none;
+}
+
+#terminalPHP::placeholder {
+    color: #565d7e;
+}
+
+#terminalPYTHON {
+    color: #a7f3d0;
+}
+
+.btn-transpilar {
+    background: linear-gradient(135deg, #746bff 0%, #e8ece8 100%);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 24px;
+    width: 200px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    font-size: 18px;
+    font-weight: 600;
+    color: #270450;
+    cursor: pointer;
+}
+
+.btn-transpilar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(116, 107, 255, 0.35);
+}

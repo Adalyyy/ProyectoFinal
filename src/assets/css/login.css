@@ -1,0 +1,110 @@
+.login-fondo {
+    background-color: #0b0d17;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.login-ventana {
+    background: radial-gradient(circle at top center, #252849 0%, #151828 45%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+}
+
+.punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.rojo { background-color: #ff5f56; }
+.amarillo { background-color: #ffbd2e; }
+.verde { background-color: #27c93f; }
+
+.login-titulo {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.9rem;
+}
+
+.login-subtitulo {
+    color: #9499b7;
+    font-size: 0.95rem;
+}
+
+.login-label {
+    color: #cbd5e1;
+    font-weight: 500;
+    margin-bottom: 6px;
+    font-size: 0.92rem;
+}
+
+.login-input {
+    background-color: #121521 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+    color: #7dd3fc !important;
+    padding: 12px 14px !important;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-input::placeholder {
+    color: #565d7e;
+}
+
+.login-input:focus {
+    background-color: #121521 !important;
+    border-color: #746bff !important;
+    box-shadow: 0 0 0 3px rgba(116, 107, 255, 0.25) !important;
+    color: #ffffff !important;
+}
+
+.login-error {
+    color: #ff5f56;
+    font-size: 0.85rem;
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+/* Botón principal (mismo degradado que Transpilar) */
+.btn-login-primario {
+    background: linear-gradient(135deg, #746bff 0%, #e8ece8 100%);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 24px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #270450;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-login-primario:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(116, 107, 255, 0.35);
+}
+
+.btn-login-secundario {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 50px;
+    padding: 11px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-login-secundario:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+}
+.login-input[type="date"] {
+    color-scheme: dark;
+}
