@@ -10,7 +10,7 @@ import RutasPublicas from './routes/RutasPublicas'
 
 const App=()=> {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/ProyectoFinal">
       <Routes>
         <Route path="/" element={<RutasPrivadas><Home/></RutasPrivadas>} />
         <Route path="/registro" element={<RutasPublicas><Registro/></RutasPublicas>} />
